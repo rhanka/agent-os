@@ -2665,7 +2665,7 @@
         3
       ],
       [
-        "engram",
+        "@sentropic/engram",
         3
       ],
       [
@@ -19772,7 +19772,7 @@
         23
       ],
       [
-        "engram",
+        "@sentropic/engram",
         23
       ],
       [
@@ -82464,7 +82464,7 @@
         1
       ],
       [
-        "lock.dependencies.engram",
+        "lock.dependencies.@sentropic/engram",
         1
       ],
       [
