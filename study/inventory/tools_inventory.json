@@ -1664,7 +1664,7 @@
         },
         "examples": [
           "which engram; engram --version 2>&1 | head -3; echo \"---\"; node /home/antoinefa/src/engram/dist/cli.js --versio...",
-          "command -v engram && engram --version 2>&1 | head -3\necho \"---\"\nnpm root -g\necho \"---\"\nls \"$(npm root -g)/graphif...",
+          "command -v engram && engram --version 2>&1 | head -3\necho \"---\"\nnpm root -g\necho \"---\"\nls \"$(npm root -g)/engram...",
           "rm -f .engram/.engram_incremental.json\nengram detect \".\" --scope auto --out .engram/.engram_detect.json 2>&..."
         ]
       },
@@ -11942,7 +11942,7 @@
           "2026-05": 1
         },
         "examples": [
-          "bash -lc 'files=$(git diff --name-only HEAD | paste -sd, -); $(cat .engram/.engram_node) \"$(cat .engram/.graphi..."
+          "bash -lc 'files=$(git diff --name-only HEAD | paste -sd, -); $(cat .engram/.engram_node) \"$(cat .engram/.engram..."
         ]
       },
       {
