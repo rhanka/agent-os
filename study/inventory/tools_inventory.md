@@ -65,7 +65,7 @@ This Markdown report is a summary view. Per-CLI tables show the top 50 items by 
 | mcp__playwright__browser_navigate | native_tool | 117 | 0.3 | - |
 | mcp__playwright__browser_snapshot | native_tool | 112 | 0.3 | - |
 | Skill | native_tool | 105 | 0.2 | - |
-| rg | binary | 102 | 0.2 | rg -n "labels" /home/antoinefa/src/graphify/src/cli-runtime.ts /home/antoinefa/src/graphify/src/cli.ts 2>/dev/null \| ... |
+| rg | binary | 102 | 0.2 | rg -n "labels" /home/antoinefa/src/engram/src/cli-runtime.ts /home/antoinefa/src/engram/src/cli.ts 2>/dev/null \| ... |
 | scw | binary | 102 | 0.2 | command -v rclone && rclone version \| head -3 <br> command -v scw && scw config get access-key >/dev/null 2>&1 && echo "sc... |
 | xargs | binary | 99 | 0.2 | find ~/src/sent-tech/ui/src -type f \( -name "*.svelte" -o -name "*.ts" -o -name "*.tsx" -o -name "*.css" -o -name "*... |
 | gcloud | binary | 98 | 0.2 | which gcloud kubectl helm terraform 2>&1; echo "---"; gcloud config list 2>&1 \| head -20 |
@@ -127,7 +127,7 @@ This Markdown report is a summary view. Per-CLI tables show the top 50 items by 
 | rm | binary | 545 | 0.2 | bash -lc 'set -e; rm -f recipe-run watch-run data-tag s3-pull; rm -f backend/log/*deces_dataprep*; export STORAGE_ACC... |
 | npx | binary | 525 | 0.2 | cd api && npx drizzle-kit generate --help \| sed -n '1,200p' |
 | mkdir | binary | 502 | 0.2 | bash -lc 'mkdir -p backend/esdata/node1 && make -C backend elasticsearch vm_max_count=true' |
-| graphify | binary | 497 | 0.2 | bash -lc 'command -v graphify && graphify --help \| sed -n "1,80p"' |
+| engram | binary | 497 | 0.2 | bash -lc 'command -v engram && engram --help \| sed -n "1,80p"' |
 | corepack | binary | 455 | 0.2 | corepack --version |
 | date | binary | 431 | 0.2 | set -e <br> cd /home/antoinefa/src/matchID/deces-ui/deces-dataprep <br> TS=$(date +%Y%m%d-%H%M%S) <br> TRASH=.reset-trash-$TS <br> mkdir ... |
 | kubectl | binary | 389 | 0.1 | kubectl cluster-info |
@@ -202,7 +202,7 @@ This Markdown report is a summary view. Per-CLI tables show the top 50 items by 
 | corepack | 145 | 455 | 0 | 600 |
 | ssh | 10 | 559 | 0 | 569 |
 | kubectl | 176 | 389 | 0 | 565 |
-| graphify | 5 | 497 | 0 | 502 |
+| engram | 5 | 497 | 0 | 502 |
 | cp | 77 | 338 | 0 | 415 |
 | gcloud | 98 | 256 | 0 | 354 |
 | mktemp | 12 | 304 | 0 | 316 |

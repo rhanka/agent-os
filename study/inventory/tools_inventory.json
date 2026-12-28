@@ -647,9 +647,9 @@
           "2026-05": 102
         },
         "examples": [
-          "rg -n \"labels\" /home/antoinefa/src/graphify/src/cli-runtime.ts /home/antoinefa/src/graphify/src/cli.ts 2>/dev/null | ...",
-          "rg -n \"graphify_labels|labels.json|persist.*labels\" /home/antoinefa/src/graphify/src/ 2>/dev/null | head -40",
-          "rg -n \"labels\" /home/antoinefa/src/graphify/src/cli-runtime.ts 2>/dev/null | head -40"
+          "rg -n \"labels\" /home/antoinefa/src/engram/src/cli-runtime.ts /home/antoinefa/src/engram/src/cli.ts 2>/dev/null | ...",
+          "rg -n \"engram_labels|labels.json|persist.*labels\" /home/antoinefa/src/engram/src/ 2>/dev/null | head -40",
+          "rg -n \"labels\" /home/antoinefa/src/engram/src/cli-runtime.ts 2>/dev/null | head -40"
         ]
       },
       {
@@ -744,9 +744,9 @@
           "2026-05": 75
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-g-g6-2-rail && mkdir -p .graphify/scratch && node dist/cli.js ontolo...",
-          "cd /home/antoinefa/src/graphify/.worktrees/track-g-g6-2-rail && node dist/cli.js ontology studio --config /home/antoi...",
-          "cd /home/antoinefa/src/graphify/.worktrees/track-g-g6-1-shell-3col && node dist/cli.js ontology studio --config /home..."
+          "cd /home/antoinefa/src/engram/.worktrees/track-g-g6-2-rail && mkdir -p .engram/scratch && node dist/cli.js ontolo...",
+          "cd /home/antoinefa/src/engram/.worktrees/track-g-g6-2-rail && node dist/cli.js ontology studio --config /home/antoi...",
+          "cd /home/antoinefa/src/engram/.worktrees/track-g-g6-1-shell-3col && node dist/cli.js ontology studio --config /home..."
         ]
       },
       {
@@ -943,9 +943,9 @@
           "2026-05": 29
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-g-g6-1-shell-3col && node dist/cli.js ontology studio --config /home...",
-          "cd /home/antoinefa/src/graphify/.claude/worktrees/agent-a2b205196ebe6b425/.graphify/scratch/install-eval && npm insta...",
-          "cd /home/antoinefa/src/graphify/.claude/worktrees/agent-a2b205196ebe6b425/.graphify/scratch/install-eval && rm -rf no..."
+          "cd /home/antoinefa/src/engram/.worktrees/track-g-g6-1-shell-3col && node dist/cli.js ontology studio --config /home...",
+          "cd /home/antoinefa/src/engram/.claude/worktrees/agent-a2b205196ebe6b425/.engram/scratch/install-eval && npm insta...",
+          "cd /home/antoinefa/src/engram/.claude/worktrees/agent-a2b205196ebe6b425/.engram/scratch/install-eval && rm -rf no..."
         ]
       },
       {
@@ -986,7 +986,7 @@
         },
         "examples": [
           "echo \"=== IDENTIFY the 3 node + 3 npm processes (full command line) ===\"\nps -eo pid,rss,etime,user,args --no-headers ...",
-          "for pr in 27 28; do echo -n \"PR #$pr: \"; gh pr checks $pr --repo rhanka/graphify 2>&1 | awk '{print $2, $1}' | sort |...",
+          "for pr in 27 28; do echo -n \"PR #$pr: \"; gh pr checks $pr --repo rhanka/engram 2>&1 | awk '{print $2, $1}' | sort |...",
           "scw config get access-key 2>&1 | head -3\necho \"len=$(scw config get access-key 2>&1 | tr -d '\\n' | wc -c)\"\necho \"pref..."
         ]
       },
@@ -1054,7 +1054,7 @@
         },
         "examples": [
           "diff /tmp/baseline-lock.json /home/antoinefa/src/entropiq/tmp/feat-flow-runtime-extract/package-lock.json | head -100",
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-drift && diff /home/antoinefa/src/graphify/tsconfig.json tsco...",
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-drift && diff /home/antoinefa/src/engram/tsconfig.json tsco...",
           "# Byte-compare expected vs what CF stores\nEXPECTED=$(scw tem domain get f11d00be-c3ef-4fe4-848a-8404c0fda144 region=f..."
         ]
       },
@@ -1160,7 +1160,7 @@
         "examples": [
           "mv /home/antoinefa/src/a2a-cli/INTENT.md /home/antoinefa/src/a2a-cli/README.md && ls /home/antoinefa/src/a2a-cli/*.md",
           "mkdir -p /home/antoinefa/src/agent-os/docs/superpowers/specs\nmkdir -p /home/antoinefa/src/agent-os/study/inventory\nmv...",
-          "mv /home/antoinefa/src/graphify/.graphify/scratch/g6-2-rail-public-pack.png /home/antoinefa/src/graphify/.worktrees/t..."
+          "mv /home/antoinefa/src/engram/.engram/scratch/g6-2-rail-public-pack.png /home/antoinefa/src/engram/.worktrees/t..."
         ]
       },
       {
@@ -1272,8 +1272,8 @@
         },
         "examples": [
           "cd ~/src/codex-claude/cliproxy && tar xzf CLIProxyAPI_7.0.0_linux_amd64.tar.gz && ls -la",
-          "npm pack --pack-destination /tmp/graphify-pack-check 2>&1 | tail -3 && ls /tmp/graphify-pack-check/ && tar tzf /tmp/g...",
-          "mkdir -p .graphify/scratch/pack && npm pack --pack-destination .graphify/scratch/pack 2>&1 | tail -3 && ls .graphify/..."
+          "npm pack --pack-destination /tmp/engram-pack-check 2>&1 | tail -3 && ls /tmp/engram-pack-check/ && tar tzf /tmp/g...",
+          "mkdir -p .engram/scratch/pack && npm pack --pack-destination .engram/scratch/pack 2>&1 | tail -3 && ls .engram/..."
         ]
       },
       {
@@ -1321,7 +1321,7 @@
         "examples": [
           "chromium --headless --no-sandbox --disable-gpu --hide-scrollbars --window-size=1440,1000 --screenshot=/home/antoinefa...",
           "chromium --headless --no-sandbox --disable-gpu --hide-scrollbars --force-device-scale-factor=1 --window-size=1440,110...",
-          "mkdir -p /home/antoinefa/src/graphify/.worktrees/track-g-g6-3-routing/.graphify/scratch\nchromium --headless --no-sand..."
+          "mkdir -p /home/antoinefa/src/engram/.worktrees/track-g-g6-3-routing/.engram/scratch\nchromium --headless --no-sand..."
         ]
       },
       {
@@ -1655,7 +1655,7 @@
         ]
       },
       {
-        "name": "graphify",
+        "name": "engram",
         "type": "binary",
         "count": 5,
         "pct": 0.0105,
@@ -1663,9 +1663,9 @@
           "2026-05": 5
         },
         "examples": [
-          "which graphify; graphify --version 2>&1 | head -3; echo \"---\"; node /home/antoinefa/src/graphify/dist/cli.js --versio...",
-          "command -v graphify && graphify --version 2>&1 | head -3\necho \"---\"\nnpm root -g\necho \"---\"\nls \"$(npm root -g)/graphif...",
-          "rm -f .graphify/.graphify_incremental.json\ngraphify detect \".\" --scope auto --out .graphify/.graphify_detect.json 2>&..."
+          "which engram; engram --version 2>&1 | head -3; echo \"---\"; node /home/antoinefa/src/engram/dist/cli.js --versio...",
+          "command -v engram && engram --version 2>&1 | head -3\necho \"---\"\nnpm root -g\necho \"---\"\nls \"$(npm root -g)/graphif...",
+          "rm -f .engram/.engram_incremental.json\nengram detect \".\" --scope auto --out .engram/.engram_detect.json 2>&..."
         ]
       },
       {
@@ -1985,7 +1985,7 @@
         },
         "examples": [
           "git show 29b2c243:package-lock.json > /tmp/baseline-lock.json && md5sum /tmp/baseline-lock.json /home/antoinefa/src/e...",
-          "md5sum /home/antoinefa/src/graphify/src/hyperedges.ts /home/antoinefa/src/graphify/.worktrees/track-f-h1-hypergraph/s...",
+          "md5sum /home/antoinefa/src/engram/src/hyperedges.ts /home/antoinefa/src/engram/.worktrees/track-f-h1-hypergraph/s...",
           "md5sum /home/antoinefa/src/spa-transpose-cv/api/templates/tenants/scalian/template.docx /home/antoinefa/src/spa-trans..."
         ]
       },
@@ -2040,7 +2040,7 @@
           "2026-05": 3
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-p2 && gh pr create --draft --base main --repo rhanka/graphify...",
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-p2 && gh pr create --draft --base main --repo rhanka/engram...",
           "git commit -m \"$(cat <<'EOF'\nfeat(examples): add gke-ephemeral GKE Autopilot deployment example\n\nProvides a short-liv...",
           "cd /home/antoinefa/src/sent-tech-design-system-form && git commit -m \"$(cat <<'EOF'\nfeat(svelte): add Form and FormGr..."
         ]
@@ -2054,9 +2054,9 @@
           "2026-05": 3
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me...",
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me...",
           "git add package.json package-lock.json src/detect.ts src/pdf-preflight.ts src/pdf-ocr.ts tests/pdf-preflight.test.ts ...",
-          "git push -u origin feat/track-e-deps-cleanup-f-setup 2>&1 | tail -3 && gh pr create --repo rhanka/graphify --base mai..."
+          "git push -u origin feat/track-e-deps-cleanup-f-setup 2>&1 | tail -3 && gh pr create --repo rhanka/engram --base mai..."
         ]
       },
       {
@@ -2154,7 +2154,7 @@
           "2026-05": 2
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me...",
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me...",
           "cd /home/antoinefa/src/sent-tech-design-system-form && git commit -m \"$(cat <<'EOF'\nfeat(svelte): add Form and FormGr..."
         ]
       },
@@ -2310,7 +2310,7 @@
         },
         "examples": [
           "for ln in 2140 2209 2331 2464 2554 2597 2642 2675 2767 2883 2914 2952 2998 3051 3120 3199 3289 3327 3390 3449 3460 35...",
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-drift && ln -s /home/antoinefa/src/graphify/node_modules node..."
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-drift && ln -s /home/antoinefa/src/engram/node_modules node..."
         ]
       },
       {
@@ -2348,8 +2348,8 @@
           "2026-05": 2
         },
         "examples": [
-          "chmod +x scripts/preuat-descriptions.sh && rm -rf .graphify/scratch .graphify/ontology && ./scripts/preuat-descriptio...",
-          "./scripts/preuat-descriptions.sh 2>&1 | tail -3 && node /home/antoinefa/src/graphify/dist/cli.js ontology candidates ..."
+          "chmod +x scripts/preuat-descriptions.sh && rm -rf .engram/scratch .engram/ontology && ./scripts/preuat-descriptio...",
+          "./scripts/preuat-descriptions.sh 2>&1 | tail -3 && node /home/antoinefa/src/engram/dist/cli.js ontology candidates ..."
         ]
       },
       {
@@ -2857,7 +2857,7 @@
           "2026-05": 1
         },
         "examples": [
-          "git push -u origin feat/track-e-deps-cleanup-f-setup 2>&1 | tail -3 && gh pr create --repo rhanka/graphify --base mai..."
+          "git push -u origin feat/track-e-deps-cleanup-f-setup 2>&1 | tail -3 && gh pr create --repo rhanka/engram --base mai..."
         ]
       },
       {
@@ -2917,7 +2917,7 @@
           "2026-05": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me..."
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me..."
         ]
       },
       {
@@ -2977,7 +2977,7 @@
           "2026-05": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me..."
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me..."
         ]
       },
       {
@@ -3217,7 +3217,7 @@
           "2026-05": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-p2 && gh pr create --draft --base main --repo rhanka/graphify..."
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-p2 && gh pr create --draft --base main --repo rhanka/engram..."
         ]
       },
       {
@@ -3937,7 +3937,7 @@
           "2026-05": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me..."
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me..."
         ]
       },
       {
@@ -4045,7 +4045,7 @@
           "2026-05": 1
         },
         "examples": [
-          "git push -u origin feat/track-e-deps-cleanup-f-setup 2>&1 | tail -3 && gh pr create --repo rhanka/graphify --base mai..."
+          "git push -u origin feat/track-e-deps-cleanup-f-setup 2>&1 | tail -3 && gh pr create --repo rhanka/engram --base mai..."
         ]
       },
       {
@@ -4237,7 +4237,7 @@
           "2026-05": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me..."
+          "cd /home/antoinefa/src/engram/.worktrees/track-f-0816-p3 && git add src/security.ts src/export.ts tests/sanitize-me..."
         ]
       },
       {
@@ -5183,7 +5183,7 @@
         ]
       },
       {
-        "name": "graphify",
+        "name": "engram",
         "type": "binary",
         "count": 497,
         "pct": 0.1898,
@@ -5192,9 +5192,9 @@
           "2026-05": 263
         },
         "examples": [
-          "bash -lc 'command -v graphify && graphify --help | sed -n \"1,80p\"'",
-          "bash -lc 'graphify scope inspect /home/antoinefa/src/matchID/matchID --scope auto | sed -n \"1,200p\"'",
-          "bash -lc 'graphify update --help | sed -n \"1,220p\"'"
+          "bash -lc 'command -v engram && engram --help | sed -n \"1,80p\"'",
+          "bash -lc 'engram scope inspect /home/antoinefa/src/matchID/matchID --scope auto | sed -n \"1,200p\"'",
+          "bash -lc 'engram update --help | sed -n \"1,220p\"'"
         ]
       },
       {
@@ -6152,7 +6152,7 @@
           "2026-05": 24
         },
         "examples": [
-          "{\"repository_full_name\":\"rhanka/graphify\",\"pr_number\":6}",
+          "{\"repository_full_name\":\"rhanka/engram\",\"pr_number\":6}",
           "{\"repository_full_name\":\"rhanka/nc-fullstack\",\"pr_number\":21}",
           "{\"repository_full_name\":\"rhanka/nc-fullstack\",\"pr_number\":23}"
         ]
@@ -6422,7 +6422,7 @@
           "2026-05": 17
         },
         "examples": [
-          "{\"repository_full_name\":\"rhanka/graphify\",\"base_branch\":\"v3-typescript\",\"head_branch\":\"chore/upstream-v4-0.4.23-parit...",
+          "{\"repository_full_name\":\"rhanka/engram\",\"base_branch\":\"v3-typescript\",\"head_branch\":\"chore/upstream-v4-0.4.23-parit...",
           "{\"repository_full_name\":\"rhanka/nc-fullstack\",\"head_branch\":\"hotfix-ocr-dir-prod-enoent\",\"base_branch\":\"master\",\"titl...",
           "{\"repository_full_name\":\"rhanka/nc-fullstack\",\"base_branch\":\"master\",\"head_branch\":\"hotfix-ci-split-runtime-data-down..."
         ]
@@ -6831,7 +6831,7 @@
           "2026-05": 7
         },
         "examples": [
-          "{\"repository_full_name\":\"rhanka/graphify\",\"pr_number\":6,\"merge_method\":\"merge\",\"expected_head_sha\":\"c5eb40c96720cc3f4...",
+          "{\"repository_full_name\":\"rhanka/engram\",\"pr_number\":6,\"merge_method\":\"merge\",\"expected_head_sha\":\"c5eb40c96720cc3f4...",
           "{\"repository_full_name\":\"rhanka/nc-fullstack\",\"pr_number\":23,\"merge_method\":\"squash\",\"commit_title\":\"Fix API image ch...",
           "{\"repository_full_name\":\"rhanka/nc-fullstack\",\"pr_number\":24,\"merge_method\":\"squash\",\"commit_title\":\"Fix CI retrieval..."
         ]
@@ -6862,7 +6862,7 @@
         "examples": [
           "{\"query\":\"user:rhanka rhanka\",\"per_page\":20}",
           "{\"query\":\"user:rhanka\",\"per_page\":100}",
-          "{\"query\":\"repo:rhanka/graphify\",\"per_page\":5}"
+          "{\"query\":\"repo:rhanka/engram\",\"per_page\":5}"
         ]
       },
       {
@@ -7393,7 +7393,7 @@
         },
         "examples": [
           "bash -lc 'mapfile -t files < <(git -C /home/antoinefa/src/top-ai-ideas-fullstack diff --name-only $(git -C /home/anto...",
-          "bash -lc '\nset -euo pipefail\nCORPUS_DIR=/tmp/nc-graphify-data\nrm -rf \"$CORPUS_DIR\"\nmkdir -p \"$CORPUS_DIR/non_conformi...",
+          "bash -lc '\nset -euo pipefail\nCORPUS_DIR=/tmp/nc-engram-data\nrm -rf \"$CORPUS_DIR\"\nmkdir -p \"$CORPUS_DIR/non_conformi...",
           "find /home/antoinefa/src -maxdepth 2 -mindepth 2 -name .git -type d -print0 | while IFS= read -r -d '' gd; do\n  repo=..."
         ]
       },
@@ -7465,9 +7465,9 @@
           "2026-05": 4
         },
         "examples": [
-          "{\"repo\":\"rhanka/graphify\",\"query\":\"is:issue is:open bug\",\"topn\":10,\"sort\":\"updated\",\"order\":\"desc\"}",
+          "{\"repo\":\"rhanka/engram\",\"query\":\"is:issue is:open bug\",\"topn\":10,\"sort\":\"updated\",\"order\":\"desc\"}",
           "{\"repo\":\"safishamsi/graphify\",\"query\":\"is:issue is:open bug\",\"topn\":15,\"sort\":\"updated\",\"order\":\"desc\"}",
-          "{\"repo\":\"rhanka/graphify\",\"query\":\"absolute paths update generated artifacts graphify update\",\"topn\":10,\"sort\":\"updat..."
+          "{\"repo\":\"rhanka/engram\",\"query\":\"absolute paths update generated artifacts engram update\",\"topn\":10,\"sort\":\"updat..."
         ]
       },
       {
@@ -7511,7 +7511,7 @@
         },
         "examples": [
           "bash -lc 'tmp=$(mktemp -d /tmp/deces-ui-audit-proposal.XXXXXX); printf \"%s\\n\" \"$tmp\"; rsync -a --exclude node_modules...",
-          "bash -lc '\nset -euo pipefail\nROOT=/tmp/openerp-study-execution\nmkdir -p \"$ROOT/research/graphify/code-scopes\"\n\ncopy_s...",
+          "bash -lc '\nset -euo pipefail\nROOT=/tmp/openerp-study-execution\nmkdir -p \"$ROOT/research/engram/code-scopes\"\n\ncopy_s...",
           "bash -lc '\nset -euo pipefail\nROOT=/tmp/openerp-study-execution\ncd \"$ROOT/research/sources/openmeter\"\n{ find api/spec ..."
         ]
       },
@@ -7752,7 +7752,7 @@
         "examples": [
           "{\"repo\":\"rhanka/top-ai-ideas-fullstack\",\"query\":\"is:open\",\"topn\":20,\"sort\":\"updated\",\"order\":\"desc\"}",
           "{\"repo\":\"rhanka/top-ai-ideas-fullstack\",\"query\":\"merge commit 9fb343c0d3157fbd1e4e207ee6dd65e04a31d187\", \"topn\":10,\"s...",
-          "{\"repo\":\"rhanka/graphify\",\"query\":\"head:rhanka:feat/upstream-0.7.10-lot4-providers\",\"state\":\"all\",\"topn\":5}"
+          "{\"repo\":\"rhanka/engram\",\"query\":\"head:rhanka:feat/upstream-0.7.10-lot4-providers\",\"state\":\"all\",\"topn\":5}"
         ]
       },
       {
@@ -8088,8 +8088,8 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a...",
-          "set -e\nprojects=(rhanka surch graphify mcp-wave sent-tech-design-system sentropic openerp spa-transpose-cv public-dom..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a...",
+          "set -e\nprojects=(rhanka surch engram mcp-wave sent-tech-design-system sentropic openerp spa-transpose-cv public-dom..."
         ]
       },
       {
@@ -8201,7 +8201,7 @@
           "2026-04": 5
         },
         "examples": [
-          "{\"fields\":[{\"name\":\"Token name\",\"ref\":\"e105\",\"type\":\"textbox\",\"value\":\"graphify-local-publish\"},{\"name\":\"Description ...",
+          "{\"fields\":[{\"name\":\"Token name\",\"ref\":\"e105\",\"type\":\"textbox\",\"value\":\"engram-local-publish\"},{\"name\":\"Description ...",
           "{\"fields\":[{\"name\":\"Bypass two-factor authentication (2FA) for this token\",\"ref\":\"e115\",\"type\":\"checkbox\",\"value\":\"tr...",
           "{\"fields\":[{\"ref\":\"e244\",\"name\":\"Ask your question\",\"type\":\"textbox\",\"value\":\"Draft task description\"}]}"
         ]
@@ -8274,7 +8274,7 @@
         },
         "examples": [
           "bash -lc 'google-chrome --version || google-chrome-stable --version || true'",
-          "bash -lc '/usr/bin/google-chrome --remote-debugging-port=9222 >/tmp/graphify-chrome.log 2>&1 &'",
+          "bash -lc '/usr/bin/google-chrome --remote-debugging-port=9222 >/tmp/engram-chrome.log 2>&1 &'",
           "for i in 000 001 002 003 004 005 006 007 008 009 010 011; do\n  budget=$((10#$i * 150 + 50))\n  google-chrome --headles..."
         ]
       },
@@ -8359,9 +8359,9 @@
           "2026-05": 4
         },
         "examples": [
-          "GRAPHIFY_REPO=/tmp/graphify-e-092 ./scripts/preuat-reconciliation.sh",
-          "./scripts/preuat-reconciliation.sh /tmp/graphify-uat-pack/graphify.yaml",
-          "./scripts/preuat-reconciliation.sh /home/antoinefa/src/public-domaine-mystery-sagas-pack/graphify.yaml"
+          "ENGRAM_REPO=/tmp/engram-e-092 ./scripts/preuat-reconciliation.sh",
+          "./scripts/preuat-reconciliation.sh /tmp/engram-uat-pack/engram.yaml",
+          "./scripts/preuat-reconciliation.sh /home/antoinefa/src/public-domaine-mystery-sagas-pack/engram.yaml"
         ]
       },
       {
@@ -8387,7 +8387,7 @@
           "2026-05": 4
         },
         "examples": [
-          "node_modules/.bin/tsup src/workspace/index.ts --format esm --target node20 --out-dir .graphify/uat/workspace-dist --s...",
+          "node_modules/.bin/tsup src/workspace/index.ts --format esm --target node20 --out-dir .engram/uat/workspace-dist --s...",
           "node_modules/.bin/tsup --help | rg -n \"dts|config|clean\""
         ]
       },
@@ -8976,7 +8976,7 @@
         },
         "examples": [
           "{\"query\":\"author:rhanka committer-date:>=2025-04-19\",\"topn\":20}",
-          "{\"query\":\"author:rhanka\",\"repo\":\"rhanka/graphify\",\"topn\":10,\"sort\":\"author-date\",\"order\":\"desc\"}",
+          "{\"query\":\"author:rhanka\",\"repo\":\"rhanka/engram\",\"topn\":10,\"sort\":\"author-date\",\"order\":\"desc\"}",
           "{\"repo\":\"rhanka/top-ai-ideas-fullstack\",\"query\":\"9fb343c0d3157fbd1e4e207ee6dd65e04a31d187\",\"topn\":10,\"sort\":\"author-d..."
         ]
       },
@@ -9003,7 +9003,7 @@
         },
         "examples": [
           "{\"repository_full_name\":\"rhanka/top-ai-ideas-fullstack\",\"base_branch\":\"main\",\"head_branch\":\"feat/sso-google\",\"draft\":...",
-          "{\"repository_full_name\":\"rhanka/graphify\",\"base_branch\":\"v3\",\"head_branch\":\"chore/upstream-v3-rattrapage\",\"draft\":tru...",
+          "{\"repository_full_name\":\"rhanka/engram\",\"base_branch\":\"v3\",\"head_branch\":\"chore/upstream-v3-rattrapage\",\"draft\":tru...",
           "{\"repository_full_name\":\"rhanka/nc-fullstack\",\"base_branch\":\"master\",\"head_branch\":\"codex-ts-cutover-chat-runtime\",\"d..."
         ]
       },
@@ -9095,7 +9095,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9420,7 +9420,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9433,7 +9433,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9446,7 +9446,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9625,7 +9625,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9638,7 +9638,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9651,7 +9651,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9676,7 +9676,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9688,7 +9688,7 @@
           "2026-04": 2
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki...",
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki...",
           "bash -lc 'repos=(AsyncFuncAI/deepwiki-open AIDotNet/OpenDeepWiki sopaco/deepwiki-rs he-yufeng/RepoWiki daeisbae/open-..."
         ]
       },
@@ -9702,7 +9702,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9792,7 +9792,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9817,7 +9817,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9830,7 +9830,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -9856,7 +9856,7 @@
         },
         "examples": [
           "bash -lc '\nset -u\ncandidates=(\n  /home/antoinefa/src/rhanka\n  /home/antoinefa/src/opendb\n  /home/antoinefa/src/opendb...",
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -10187,7 +10187,7 @@
         },
         "examples": [
           "{\"owner\":\"matchID-project\",\"repo_name\":\"matchID\",\"query\":\"feat/refacto-make\",\"page_size\":10}",
-          "{\"owner\":\"rhanka\",\"repo_name\":\"graphify\",\"query\":\"v3\",\"page_size\":10}"
+          "{\"owner\":\"rhanka\",\"repo_name\":\"engram\",\"query\":\"v3\",\"page_size\":10}"
         ]
       },
       {
@@ -10274,7 +10274,7 @@
           "2026-05": 1
         },
         "examples": [
-          "rg -n \"argument\\(\"|\\.option\\(\"--wiki|--obsidian|--html|\\.action\\(async \\(inputPath|graphify\\.\" src/cli.ts | sed -n '1..."
+          "rg -n \"argument\\(\"|\\.option\\(\"--wiki|--obsidian|--html|\\.action\\(async \\(inputPath|engram\\.\" src/cli.ts | sed -n '1..."
         ]
       },
       {
@@ -10430,7 +10430,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -10562,7 +10562,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -10610,7 +10610,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -10646,7 +10646,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -10742,7 +10742,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -10802,7 +10802,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -10814,7 +10814,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -10838,7 +10838,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11054,7 +11054,7 @@
           "2026-05": 1
         },
         "examples": [
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -11186,7 +11186,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11222,7 +11222,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11306,7 +11306,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11462,7 +11462,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11474,7 +11474,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11486,7 +11486,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11498,7 +11498,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11582,7 +11582,7 @@
           "2026-05": 1
         },
         "examples": [
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -11594,7 +11594,7 @@
           "2026-05": 1
         },
         "examples": [
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -11618,7 +11618,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11642,7 +11642,7 @@
           "2026-04": 1
         },
         "examples": [
-          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/graphify/ts/src/skills\").glob(\"*.md\"))\nrep..."
+          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/engram/ts/src/skills\").glob(\"*.md\"))\nrep..."
         ]
       },
       {
@@ -11678,7 +11678,7 @@
           "2026-04": 1
         },
         "examples": [
-          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/graphify/ts/src/skills\").glob(\"*.md\"))\nrep..."
+          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/engram/ts/src/skills\").glob(\"*.md\"))\nrep..."
         ]
       },
       {
@@ -11690,7 +11690,7 @@
           "2026-04": 1
         },
         "examples": [
-          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/graphify/ts/src/skills\").glob(\"*.md\"))\nrep..."
+          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/engram/ts/src/skills\").glob(\"*.md\"))\nrep..."
         ]
       },
       {
@@ -11714,7 +11714,7 @@
           "2026-04": 1
         },
         "examples": [
-          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/graphify/ts/src/skills\").glob(\"*.md\"))\nrep..."
+          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/engram/ts/src/skills\").glob(\"*.md\"))\nrep..."
         ]
       },
       {
@@ -11738,7 +11738,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\ncd /home/antoinefa/src/graphify/.worktrees/spec-input-scope-modes\nnpm run build >/tmp/gr..."
+          "bash -lc '\nset -euo pipefail\ncd /home/antoinefa/src/engram/.worktrees/spec-input-scope-modes\nnpm run build >/tmp/gr..."
         ]
       },
       {
@@ -11810,7 +11810,7 @@
           "2026-04": 1
         },
         "examples": [
-          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/graphify/ts/src/skills\").glob(\"*.md\"))\nrep..."
+          "python -c 'from pathlib import Path\nfiles = list(Path(\"/home/antoinefa/src/engram/ts/src/skills\").glob(\"*.md\"))\nrep..."
         ]
       },
       {
@@ -11870,7 +11870,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11930,7 +11930,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -11942,7 +11942,7 @@
           "2026-05": 1
         },
         "examples": [
-          "bash -lc 'files=$(git diff --name-only HEAD | paste -sd, -); $(cat .graphify/.graphify_node) \"$(cat .graphify/.graphi..."
+          "bash -lc 'files=$(git diff --name-only HEAD | paste -sd, -); $(cat .engram/.engram_node) \"$(cat .engram/.graphi..."
         ]
       },
       {
@@ -12206,7 +12206,7 @@
           "2026-05": 1
         },
         "examples": [
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -12254,7 +12254,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nLOG=/tmp/graphify-monitor.log\nSTATE=/tmp/graphify-monitor.last\nINTERVAL=300\n{\n  printf \"graphify monitor s..."
+          "bash -lc '\nLOG=/tmp/engram-monitor.log\nSTATE=/tmp/engram-monitor.last\nINTERVAL=300\n{\n  printf \"engram monitor s..."
         ]
       },
       {
@@ -12290,7 +12290,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -12302,7 +12302,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -12326,7 +12326,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -12914,7 +12914,7 @@
           "2026-04": 1
         },
         "examples": [
-          "bash -lc '\nset -euo pipefail\nout=/tmp/graphify-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
+          "bash -lc '\nset -euo pipefail\nout=/tmp/engram-llm-wiki-research/repos\nmkdir -p \"$out\"\nrepos=(\n  AsyncFuncAI/deepwiki..."
         ]
       },
       {
@@ -12926,7 +12926,7 @@
           "2026-05": 1
         },
         "examples": [
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -12938,7 +12938,7 @@
           "2026-04": 1
         },
         "examples": [
-          "python -c 'import json,re; p=\"/home/antoinefa/.claude/projects/-home-antoinefa-src-graphify/baffb17a-7645-4510-b854-a..."
+          "python -c 'import json,re; p=\"/home/antoinefa/.claude/projects/-home-antoinefa-src-engram/baffb17a-7645-4510-b854-a..."
         ]
       },
       {
@@ -12950,7 +12950,7 @@
           "2026-04": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
+          "cd /home/antoinefa/src/engram\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
         ]
       },
       {
@@ -12962,7 +12962,7 @@
           "2026-04": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
+          "cd /home/antoinefa/src/engram\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
         ]
       },
       {
@@ -12974,7 +12974,7 @@
           "2026-04": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
+          "cd /home/antoinefa/src/engram\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
         ]
       },
       {
@@ -12986,7 +12986,7 @@
           "2026-04": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
+          "cd /home/antoinefa/src/engram\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
         ]
       },
       {
@@ -12998,7 +12998,7 @@
           "2026-04": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
+          "cd /home/antoinefa/src/engram\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
         ]
       },
       {
@@ -13010,7 +13010,7 @@
           "2026-04": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
+          "cd /home/antoinefa/src/engram\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
         ]
       },
       {
@@ -13022,7 +13022,7 @@
           "2026-04": 1
         },
         "examples": [
-          "cd /home/antoinefa/src/graphify\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
+          "cd /home/antoinefa/src/engram\nfor a in v0.4.25 v0.4.26 v0.4.27 v0.4.28 v0.4.29 v0.4.30 v0.4.31; do\n  case \"$a\" in\n ..."
         ]
       },
       {
@@ -13046,7 +13046,7 @@
           "2026-04": 1
         },
         "examples": [
-          "python -c 'import json,re; p=\"/home/antoinefa/.claude/projects/-home-antoinefa-src-graphify/baffb17a-7645-4510-b854-a..."
+          "python -c 'import json,re; p=\"/home/antoinefa/.claude/projects/-home-antoinefa-src-engram/baffb17a-7645-4510-b854-a..."
         ]
       },
       {
@@ -13082,7 +13082,7 @@
           "2026-05": 1
         },
         "examples": [
-          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/graphify\n/home/a..."
+          "bash -lc '\nset -u\npaths=(\n/home/antoinefa/src/opendb/.worktrees/feat-milestone-1\n/home/antoinefa/src/engram\n/home/a..."
         ]
       },
       {
@@ -13502,7 +13502,7 @@
           "2026-04": 1
         },
         "examples": [
-          "{\"repo_full_name\":\"rhanka/graphify\",\"pr_number\":1,\"comment\":\"Follow-up on the latest push (`c979930`, `bbf19f4`):\\n\\n..."
+          "{\"repo_full_name\":\"rhanka/engram\",\"pr_number\":1,\"comment\":\"Follow-up on the latest push (`c979930`, `bbf19f4`):\\n\\n..."
         ]
       },
       {
@@ -13514,7 +13514,7 @@
           "2026-04": 1
         },
         "examples": [
-          "{\"repository_full_name\":\"rhanka/graphify\",\"content\":\"name: TypeScript CI\\n\\non:\\n  push:\\n    branches: [\\\"v1\\\", \\\"v2..."
+          "{\"repository_full_name\":\"rhanka/engram\",\"content\":\"name: TypeScript CI\\n\\non:\\n  push:\\n    branches: [\\\"v1\\\", \\\"v2..."
         ]
       },
       {
@@ -13526,7 +13526,7 @@
           "2026-04": 1
         },
         "examples": [
-          "{\"repository_full_name\":\"rhanka/graphify\",\"branch_name\":\"v3-typescript\",\"sha\":\"f5f3ed65f63741961afcda894204ef57daf6b1..."
+          "{\"repository_full_name\":\"rhanka/engram\",\"branch_name\":\"v3-typescript\",\"sha\":\"f5f3ed65f63741961afcda894204ef57daf6b1..."
         ]
       },
       {
@@ -13538,7 +13538,7 @@
           "2026-04": 1
         },
         "examples": [
-          "{\"repository_full_name\":\"rhanka/graphify\",\"message\":\"ci: use npm trusted publishing runtime requirements\",\"parent_sha..."
+          "{\"repository_full_name\":\"rhanka/engram\",\"message\":\"ci: use npm trusted publishing runtime requirements\",\"parent_sha..."
         ]
       },
       {
@@ -13550,7 +13550,7 @@
           "2026-04": 1
         },
         "examples": [
-          "{\"repository_full_name\":\"rhanka/graphify\",\"base_tree_sha\":\"cd09b7172d5b6dda3454008c3f8dfdc370d456ee\",\"tree_elements\":..."
+          "{\"repository_full_name\":\"rhanka/engram\",\"base_tree_sha\":\"cd09b7172d5b6dda3454008c3f8dfdc370d456ee\",\"tree_elements\":..."
         ]
       },
       {
@@ -13562,7 +13562,7 @@
           "2026-04": 1
         },
         "examples": [
-          "{\"pr_number\":1,\"repo_full_name\":\"rhanka/graphify\"}"
+          "{\"pr_number\":1,\"repo_full_name\":\"rhanka/engram\"}"
         ]
       },
       {
@@ -13634,7 +13634,7 @@
           "2026-04": 1
         },
         "examples": [
-          "{\"repository_full_name\":\"rhanka/graphify\",\"branch_name\":\"v3\",\"sha\":\"f5f3ed65f63741961afcda894204ef57daf6b166\",\"force\"..."
+          "{\"repository_full_name\":\"rhanka/engram\",\"branch_name\":\"v3\",\"sha\":\"f5f3ed65f63741961afcda894204ef57daf6b166\",\"force\"..."
         ]
       },
       {

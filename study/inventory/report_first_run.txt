@@ -115,7 +115,7 @@ Total binary invocations (cleaned): 360516
       607   0.17%  Lot
       553   0.15%  sleep
       526   0.15%  pwd [builtin]
-      511   0.14%  graphify
+      511   0.14%  engram
       490   0.14%  date
       469   0.13%  ssh
       457   0.13%  corepack
@@ -157,7 +157,7 @@ Total binary invocations (cleaned): 360516
      579     122    457  corepack
      562      36    526  pwd
      540     101    439  npx
-     525      14    511  graphify
+     525      14    511  engram
      499       9    490  date
      469       0    469  ssh
      456       0    456  organization_batch_create

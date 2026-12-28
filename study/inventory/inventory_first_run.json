@@ -681,7 +681,7 @@
         14
       ],
       [
-        "graphify",
+        "engram",
         14
       ],
       [
@@ -2665,7 +2665,7 @@
         3
       ],
       [
-        "graphifyy",
+        "engramy",
         3
       ],
       [
@@ -2697,7 +2697,7 @@
         3
       ],
       [
-        "graphify.yaml",
+        "engram.yaml",
         3
       ],
       [
@@ -4765,7 +4765,7 @@
         2
       ],
       [
-        ".graphify_labels.json",
+        ".engram_labels.json",
         2
       ],
       [
@@ -11485,7 +11485,7 @@
         1
       ],
       [
-        "graphify_labels",
+        "engram_labels",
         1
       ],
       [
@@ -11521,7 +11521,7 @@
         1
       ],
       [
-        ".graphify",
+        ".engram",
         1
       ],
       [
@@ -11929,7 +11929,7 @@
         1
       ],
       [
-        "Graphify",
+        "Engram",
         1
       ],
       [
@@ -12097,7 +12097,7 @@
         1
       ],
       [
-        "createGraphifyMesh",
+        "createEngramMesh",
         1
       ],
       [
@@ -12765,7 +12765,7 @@
         1
       ],
       [
-        "BR-graphify",
+        "BR-engram",
         1
       ],
       [
@@ -15068,7 +15068,7 @@
         514
       ],
       [
-        "graphify",
+        "engram",
         511
       ],
       [
@@ -18512,7 +18512,7 @@
         30
       ],
       [
-        "Graphify",
+        "Engram",
         30
       ],
       [
@@ -19424,7 +19424,7 @@
         25
       ],
       [
-        "graphify-out",
+        ".engram",
         25
       ],
       [
@@ -19772,7 +19772,7 @@
         23
       ],
       [
-        "graphifyy",
+        "engramy",
         23
       ],
       [
@@ -25848,7 +25848,7 @@
         10
       ],
       [
-        ".graphify",
+        ".engram",
         10
       ],
       [
@@ -27008,7 +27008,7 @@
         9
       ],
       [
-        "graphifyignore",
+        "engramignore",
         9
       ],
       [
@@ -27112,7 +27112,7 @@
         9
       ],
       [
-        "graphify.yaml",
+        "engram.yaml",
         9
       ],
       [
@@ -34420,7 +34420,7 @@
         5
       ],
       [
-        "GRAPHIFY_WHISPER",
+        "ENGRAM_WHISPER",
         5
       ],
       [
@@ -34456,7 +34456,7 @@
         5
       ],
       [
-        "graphify_version",
+        "engram_version",
         5
       ],
       [
@@ -36492,7 +36492,7 @@
         4
       ],
       [
-        "GRAPHIFY_GOOGLE_WORKSPACE",
+        "ENGRAM_GOOGLE_WORKSPACE",
         4
       ],
       [
@@ -36648,7 +36648,7 @@
         4
       ],
       [
-        "GRAPHIFY_OUT",
+        "ENGRAM_OUT",
         4
       ],
       [
@@ -37672,7 +37672,7 @@
         4
       ],
       [
-        "resolveGraphifyPaths",
+        "resolveEngramPaths",
         4
       ],
       [
@@ -37948,7 +37948,7 @@
         4
       ],
       [
-        "GRAPHIFY",
+        "ENGRAM",
         4
       ],
       [
@@ -38296,7 +38296,7 @@
         4
       ],
       [
-        "graphify_labels",
+        "engram_labels",
         4
       ],
       [
@@ -38324,11 +38324,11 @@
         4
       ],
       [
-        "process.env.GRAPHIFY_WHISPER_MODEL",
+        "process.env.ENGRAM_WHISPER_MODEL",
         4
       ],
       [
-        "GRAPHIFY_WHISPER_MODEL",
+        "ENGRAM_WHISPER_MODEL",
         4
       ],
       [
@@ -38348,7 +38348,7 @@
         4
       ],
       [
-        ".graphify_",
+        ".engram_",
         4
       ],
       [
@@ -38404,7 +38404,7 @@
         4
       ],
       [
-        "GRAPHIFY_PDF_OCR",
+        "ENGRAM_PDF_OCR",
         4
       ],
       [
@@ -41064,7 +41064,7 @@
         3
       ],
       [
-        "graphify_wiki_description",
+        "engram_wiki_description",
         3
       ],
       [
@@ -41088,7 +41088,7 @@
         3
       ],
       [
-        "GraphifyProjectConfig",
+        "EngramProjectConfig",
         3
       ],
       [
@@ -42132,7 +42132,7 @@
         3
       ],
       [
-        "GRAPHIFY_MAX_OUTPUT_TOKENS",
+        "ENGRAM_MAX_OUTPUT_TOKENS",
         3
       ],
       [
@@ -43872,7 +43872,7 @@
         3
       ],
       [
-        "graphify-ontology-dataprep",
+        "engram-ontology-dataprep",
         3
       ],
       [
@@ -43888,7 +43888,7 @@
         3
       ],
       [
-        "test_prepare_graphify",
+        "test_prepare_engram",
         3
       ],
       [
@@ -44288,7 +44288,7 @@
         3
       ],
       [
-        "graphify_transcripts",
+        "engram_transcripts",
         3
       ],
       [
@@ -44308,7 +44308,7 @@
         3
       ],
       [
-        ".graphify_detect.json",
+        ".engram_detect.json",
         3
       ],
       [
@@ -44404,7 +44404,7 @@
         3
       ],
       [
-        "graphify_pdf_ocr",
+        "engram_pdf_ocr",
         3
       ],
       [
@@ -44428,7 +44428,7 @@
         3
       ],
       [
-        "graphify_conversion",
+        "engram_conversion",
         3
       ],
       [
@@ -44560,7 +44560,7 @@
         3
       ],
       [
-        "GRAPHIFY_CHANGED",
+        "ENGRAM_CHANGED",
         3
       ],
       [
@@ -49152,7 +49152,7 @@
         2
       ],
       [
-        "GRAPHIFY_",
+        "ENGRAM_",
         2
       ],
       [
@@ -49216,7 +49216,7 @@
         2
       ],
       [
-        "GRAPHIFY_.",
+        "ENGRAM_.",
         2
       ],
       [
@@ -49228,7 +49228,7 @@
         2
       ],
       [
-        "GRAPHIFY_RUN_DIRECT_LLM_UAT",
+        "ENGRAM_RUN_DIRECT_LLM_UAT",
         2
       ],
       [
@@ -53464,7 +53464,7 @@
         2
       ],
       [
-        "prepare-graphify",
+        "prepare-engram",
         2
       ],
       [
@@ -53472,11 +53472,11 @@
         2
       ],
       [
-        "prepare-graphify-inputs",
+        "prepare-engram-inputs",
         2
       ],
       [
-        "Graphify.",
+        "Engram.",
         2
       ],
       [
@@ -53600,7 +53600,7 @@
         2
       ],
       [
-        "merge-graphify",
+        "merge-engram",
         2
       ],
       [
@@ -54620,7 +54620,7 @@
         2
       ],
       [
-        "process.env.GRAPHIFY_WHISPER_CACHE_DIR",
+        "process.env.ENGRAM_WHISPER_CACHE_DIR",
         2
       ],
       [
@@ -54652,7 +54652,7 @@
         2
       ],
       [
-        "process.env.GRAPHIFY_WHISPER_MODEL_DIR",
+        "process.env.ENGRAM_WHISPER_MODEL_DIR",
         2
       ],
       [
@@ -54668,7 +54668,7 @@
         2
       ],
       [
-        "GRAPHIFY_WHISPER_MODEL_DIR",
+        "ENGRAM_WHISPER_MODEL_DIR",
         2
       ],
       [
@@ -54708,11 +54708,11 @@
         2
       ],
       [
-        ".graphify_transcripts.json",
+        ".engram_transcripts.json",
         2
       ],
       [
-        ".graphify_pdf_ocr.json",
+        ".engram_pdf_ocr.json",
         2
       ],
       [
@@ -54720,7 +54720,7 @@
         2
       ],
       [
-        "GRAPHIFY_PDF_OCR_MODEL",
+        "ENGRAM_PDF_OCR_MODEL",
         2
       ],
       [
@@ -55000,7 +55000,7 @@
         2
       ],
       [
-        "graphifyinclude",
+        "engraminclude",
         2
       ],
       [
@@ -64732,7 +64732,7 @@
         1
       ],
       [
-        "GraphifyOutputPolicy",
+        "EngramOutputPolicy",
         1
       ],
       [
@@ -64872,7 +64872,7 @@
         1
       ],
       [
-        "GraphifyProjectOntologyOutputPolicy",
+        "EngramProjectOntologyOutputPolicy",
         1
       ],
       [
@@ -67144,7 +67144,7 @@
         1
       ],
       [
-        "GRAPHIFY_MAX",
+        "ENGRAM_MAX",
         1
       ],
       [
@@ -71888,7 +71888,7 @@
         1
       ],
       [
-        "05-graphify",
+        "05-engram",
         1
       ],
       [
@@ -79436,7 +79436,7 @@
         1
       ],
       [
-        "YYYY-MM-DD-llm-wiki-graphify-integration",
+        "YYYY-MM-DD-llm-wiki-engram-integration",
         1
       ],
       [
@@ -79444,7 +79444,7 @@
         1
       ],
       [
-        "prepare-graphify-inputs.",
+        "prepare-engram-inputs.",
         1
       ],
       [
@@ -81100,7 +81100,7 @@
         1
       ],
       [
-        ".graphify_runtime.json",
+        ".engram_runtime.json",
         1
       ],
       [
@@ -81184,7 +81184,7 @@
         1
       ],
       [
-        "graphify_extract",
+        "engram_extract",
         1
       ],
       [
@@ -81480,7 +81480,7 @@
         1
       ],
       [
-        "graphify_python",
+        "engram_python",
         1
       ],
       [
@@ -81552,7 +81552,7 @@
         1
       ],
       [
-        "graphify_runtime",
+        "engram_runtime",
         1
       ],
       [
@@ -81568,7 +81568,7 @@
         1
       ],
       [
-        "graphify_cached",
+        "engram_cached",
         1
       ],
       [
@@ -81804,7 +81804,7 @@
         1
       ],
       [
-        "graphify.toml",
+        "engram.toml",
         1
       ],
       [
@@ -81880,7 +81880,7 @@
         1
       ],
       [
-        "graphify_semantic_new",
+        "engram_semantic_new",
         1
       ],
       [
@@ -82008,11 +82008,11 @@
         1
       ],
       [
-        "DEFAULT_GRAPHIFY_STATE_DIR",
+        "DEFAULT_ENGRAM_STATE_DIR",
         1
       ],
       [
-        "NEXT_GRAPHIFY_STATE_DIR",
+        "NEXT_ENGRAM_STATE_DIR",
         1
       ],
       [
@@ -82300,7 +82300,7 @@
         1
       ],
       [
-        "graphify_out",
+        "engram_out",
         1
       ],
       [
@@ -82444,19 +82444,19 @@
         1
       ],
       [
-        "GRAPHIFY_WHISPER_MODEL_ID",
+        "ENGRAM_WHISPER_MODEL_ID",
         1
       ],
       [
-        "GRAPHIFY_WHISPER_MODEL_REVISION",
+        "ENGRAM_WHISPER_MODEL_REVISION",
         1
       ],
       [
-        "GRAPHIFY_WHISPER_DEVICE",
+        "ENGRAM_WHISPER_DEVICE",
         1
       ],
       [
-        "GRAPHIFY_WHISPER_COMPUTE_TYPE",
+        "ENGRAM_WHISPER_COMPUTE_TYPE",
         1
       ],
       [
@@ -82464,7 +82464,7 @@
         1
       ],
       [
-        "lock.dependencies.graphifyy",
+        "lock.dependencies.engramy",
         1
       ],
       [
@@ -82592,7 +82592,7 @@
         1
       ],
       [
-        "graphify_source_file",
+        "engram_source_file",
         1
       ],
       [
@@ -82728,11 +82728,11 @@
         1
       ],
       [
-        "installGraphify",
+        "installEngram",
         1
       ],
       [
-        "uninstallGraphify",
+        "uninstallEngram",
         1
       ],
       [
@@ -82752,7 +82752,7 @@
         1
       ],
       [
-        "graphify-serve-test",
+        "engram-serve-test",
         1
       ],
       [
@@ -82784,7 +82784,7 @@
         1
       ],
       [
-        "SPEC_GRAPHIFY",
+        "SPEC_ENGRAM",
         1
       ],
       [
@@ -82860,11 +82860,11 @@
         1
       ],
       [
-        "graphify_image_routing_labels_v1",
+        "engram_image_routing_labels_v1",
         1
       ],
       [
-        "graphify_image_routing_rules_v1",
+        "engram_image_routing_rules_v1",
         1
       ],
       [
@@ -83184,7 +83184,7 @@
         1
       ],
       [
-        "graphify.js",
+        "engram.js",
         1
       ],
       [
@@ -83272,7 +83272,7 @@
         1
       ],
       [
-        "graphify_root",
+        "engram_root",
         1
       ],
       [
@@ -83340,7 +83340,7 @@
         1
       ],
       [
-        "GRAPHIFY_RUN_MISTRAL_OCR_UAT",
+        "ENGRAM_RUN_MISTRAL_OCR_UAT",
         1
       ],
       [
@@ -83412,7 +83412,7 @@
         1
       ],
       [
-        "loadGraphifyIgnore",
+        "loadEngramIgnore",
         1
       ],
       [
@@ -83484,7 +83484,7 @@
         1
       ],
       [
-        "graphify-rebuild.log",
+        "engram-rebuild.log",
         1
       ],
       [
@@ -83504,7 +83504,7 @@
         1
       ],
       [
-        "graphify.exe",
+        "engram.exe",
         1
       ],
       [
@@ -83556,7 +83556,7 @@
         1
       ],
       [
-        "GRAPHIFY_VIZ_NODE_LIMIT",
+        "ENGRAM_VIZ_NODE_LIMIT",
         1
       ],
       [
@@ -83592,11 +83592,11 @@
         1
       ],
       [
-        "graphifyignore_patterns",
+        "engramignore_patterns",
         1
       ],
       [
-        "loadGraphifyignore",
+        "loadEngramignore",
         1
       ],
       [
@@ -83784,7 +83784,7 @@
         1
       ],
       [
-        "graphify-json",
+        "engram-json",
         1
       ],
       [
@@ -83916,7 +83916,7 @@
         1
       ],
       [
-        "GraphifyLlmExecution",
+        "EngramLlmExecution",
         1
       ],
       [
@@ -84020,11 +84020,11 @@
         1
       ],
       [
-        "graphify-mystery",
+        "engram-mystery",
         1
       ],
       [
-        "graphify_wiki_description_v1",
+        "engram_wiki_description_v1",
         1
       ],
       [
